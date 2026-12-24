@@ -1,0 +1,4 @@
+NFI: 23 loci, drop-out 0.3: 0 of 20000 simulated stains contain a colliding pair
+NFI: 23 loci, drop-out 0.5: 0 of 20000 simulated stains contain a colliding pair
+ESX17: 16 loci, drop-out 0.3: 0 of 20000 simulated stains contain a colliding pair
+ESX17: 16 loci, drop-out 0.5: 0 of 20000 simulated stains contain a colliding pair

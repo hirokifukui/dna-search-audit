@@ -1,0 +1,6 @@
+work/
+lib_cache/
+__pycache__/
+*.log
+*.properties
+!checks/log4j.properties

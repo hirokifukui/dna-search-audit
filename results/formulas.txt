@@ -1,0 +1,18 @@
+SmartRank
+No relation theta | cases 3990 different 0 NaN 0 ratio 
+No relation theta=0 | cases 2010 different 0 NaN 0 ratio 
+LRmix Studio
+Cousin theta | cases 239 different 0 NaN 0 ratio 
+Cousin theta=0 | cases 128 different 97 NaN 0 ratio 1 to 1.68
+Grandparent/Grandchild theta | cases 249 different 0 NaN 0 ratio 
+Grandparent/Grandchild theta=0 | cases 141 different 0 NaN 0 ratio 
+Half-sibling theta | cases 274 different 0 NaN 0 ratio 
+Half-sibling theta=0 | cases 157 different 0 NaN 0 ratio 
+No relation theta | cases 3764 different 0 NaN 0 ratio 
+No relation theta=0 | cases 1897 different 0 NaN 0 ratio 
+Parent/Child theta | cases 251 different 0 NaN 0 ratio 
+Parent/Child theta=0 | cases 136 different 0 NaN 0 ratio 
+Sibling theta | cases 256 different 0 NaN 0 ratio 
+Sibling theta=0 | cases 132 different 0 NaN 0 ratio 
+Uncle/Nephew theta | cases 245 different 0 NaN 0 ratio 
+Uncle/Nephew theta=0 | cases 131 different 0 NaN 0 ratio 

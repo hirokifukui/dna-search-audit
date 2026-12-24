@@ -1,0 +1,9 @@
+SmartRank and LRmix Studio are Copyright (C) Netherlands Forensic Institute. https://github.com/smartrank
+CaseSolver and EuroForMix are Copyright (C) Øyvind Bleka. https://github.com/oyvble
+Their licences are in their repositories. The programs are fetched by setup.sh and are not included here.
+
+checks/data/ holds the example stain and references of EuroForMix in other file layouts.
+checks/ and setup.sh: GPL-3.0 (LICENSE).
+README.md, FINDINGS.md and results/: Copyright (C) 2026 Hiroki Fukui, Creative Commons Attribution 4.0 International (LICENSE-docs).
+
+This repository is not affiliated with or endorsed by the developers of these programs.

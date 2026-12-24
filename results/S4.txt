@@ -1,0 +1,1 @@
+LOG SmartRankLogfileReader dropin=0.01 theta=null lrThreshold=null rare=null hdUnknowns=2 d=0.2 cand=0.1

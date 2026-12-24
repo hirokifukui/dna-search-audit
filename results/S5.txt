@@ -1,0 +1,3 @@
+CRIT xml: file mentions V true, known profiles after reading back []
+CRIT json: file mentions V true, known profiles after reading back []
+CRIT LR theta .03 with the typed non-contributor 87.62787233209269 ; after reading back 202.9893355071394

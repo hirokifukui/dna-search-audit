@@ -1,0 +1,5 @@
+order A B P | A=Unknown 1, B=Unknown 2, P=Unknown 2 | L1: Unknown 1 18/19; Unknown 2 10/11 
+order P A B | P=Unknown 1, A=Unknown 1, B=Unknown 1 | L1: Unknown 1 18/19 
+order A P B | A=Unknown 1, P=Unknown 1, B=Unknown 2 | L1: Unknown 1 18/19; Unknown 2 10/11 
+duplicate row L1: 18/19 | messages: 0 
+references sorted by marker, R1 lacks L1: wrong 0 of 35 | A is R2 

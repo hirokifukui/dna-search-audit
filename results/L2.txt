@@ -1,0 +1,1 @@
+loci 23 log10 LR lowered by: median 0.02, max 0.21; largest single-locus factor 1.62

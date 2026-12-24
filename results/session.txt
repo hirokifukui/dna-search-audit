@@ -1,0 +1,10 @@
+Linux 6.18.44-fc-v5705 x86_64
+openjdk version "1.8.0_514"
+OpenJDK Runtime Environment (build 1.8.0_514-8u514-b01~us1-0ubuntu1~24.04.1-b01)
+OpenJDK 64-Bit Server VM (build 25.514-b01, mixed mode)
+R version 4.3.3 (2024-02-29) -- "Angel Food Cake"
+Python 3.13.18
+smartrank 510383f503ee460fb6811fea6150acea53909335
+lrmixstudio 2620851077f5f395fda6e75902b6bc4c537a706c
+casesolver db195b56885679758b5a005df3b759bffc7fa6ee
+euroformix 800c314c91235e2b9a67270437226d4dada325b4

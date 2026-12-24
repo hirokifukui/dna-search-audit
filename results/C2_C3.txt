@@ -1,0 +1,36 @@
+== RMP
+          rn                     
+[1,] "#1" "full"      "3.229e-03"
+[2,] "#2" "order"     "1.000e-09"
+[3,] "#3" "missing1"  "2.691e-05"
+[4,] "#4" "missing2"  "1.495e-07"
+[5,] "#5" "missingNA" "1.495e-07"
+[6,] "#6" "rare"      "2.691e-05"
+[7,] "#7" "one"       "2.691e-05"
+expected full 0.003229  missing1 0.02691  missing2 0.1495  rare 2.686e-05  one=homozygote 0.006701 
+== concordance
+WARNING: number of items to replace is not a multiple of replacement length 
+     [,1]  [,2] [,3]
+[1,] "1"   "S5" "S1"
+[2,] "1"   "S5" "S4"
+[3,] "1"   "S1" "S4"
+[4,] "1"   "S2" "S4"
+[5,] "1"   "S2" "S1"
+[6,] "0.5" "S1" "S2"
+[7,] "0.5" "S3" "S4"
+true: share of FIRST's alleles found in SECOND
+S5 -> S1 shown 1 true 1  best of the two directions 1 
+S5 -> S4 shown 1 true 1  best of the two directions 1 
+S1 -> S4 shown 1 true 1  best of the two directions 1 
+S2 -> S4 shown 1 true 1  best of the two directions 1 
+S2 -> S1 shown 1 true 1  best of the two directions 1 
+S1 -> S2 shown 0.5 true 0.5  best of the two directions 1 
+S3 -> S4 shown 0.5 true 0.5  best of the two directions 0.5 
+all pairs that should be listed:
+S1 S2 0.5 1 
+S1 S4 1 0.667 
+S1 S5 1 1 
+S2 S4 1 0.333 
+S2 S5 1 0.5 
+S3 S4 0.5 0.333 
+S4 S5 0.667 1 

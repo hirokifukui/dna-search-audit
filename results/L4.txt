@@ -1,0 +1,9 @@
+SAVE P1 / No relation rare=5.0E-4 -> restore ok=true msg= rel=No relation relative=null theta=0.01 dropin=0.01 rare=0.001
+SAVE empty case number -> restore ok=false msg=Cannot restore this session: String index out of range: -1
+SAVE P1 / Parent/Child rare=5.0E-4 -> restore ok=true msg= rel=Parent/Child relative=P1 theta=0.01 dropin=0.01 rare=0.001
+SAVE P1 / Sibling rare=5.0E-4 -> restore ok=true msg= rel=Sibling relative=P1 theta=0.01 dropin=0.01 rare=0.001
+SAVE P1 / Half-sibling rare=5.0E-4 -> restore ok=true msg= rel=Half-sibling relative=P1 theta=0.01 dropin=0.01 rare=0.001
+SAVE P1 / Grandparent/Grandchild rare=5.0E-4 -> restore ok=true msg= rel=Grandparent/Grandchild relative=P1 theta=0.01 dropin=0.01 rare=0.001
+SAVE P1 / Uncle/Nephew rare=5.0E-4 -> restore ok=false msg=Cannot restore this session: No enum constant nl.minvenj.nfi.lrmixstudio.domain.Relatedness.Relation.UNCLE_NEPHEW
+SAVE P1 / Cousin rare=5.0E-4 -> restore ok=true msg= rel=Cousin relative=P1 theta=0.01 dropin=0.01 rare=0.001
+SAVE Suspect One / Sibling rare=5.0E-4 -> restore ok=true msg= rel=Sibling relative=null theta=0.01 dropin=0.01 rare=0.001

@@ -1,0 +1,26 @@
+"""Compares results/ with the main numbers stated in FINDINGS.md. Exit code 1 if any differs."""
+import re, sys
+R = lambda f: open(f'results/{f}.txt').read()
+bad = 0
+def ok(name, cond):
+    global bad; bad += not cond; print(('as stated  ' if cond else 'DIFFERENT  ') + name)
+f = R('formulas'); a, b = f.split('LRmix Studio\n')
+ok('formulas: SmartRank, 6,000 cases, none different', re.findall(r'cases (\d+) different (\d+)', a) == [('3990', '0'), ('2010', '0')])
+d = re.findall(r'(.*?) \| cases (\d+) different (\d+)', b)
+ok('formulas: LRmix Studio, 8,000 cases, only cousin without theta differs', sum(int(x[1]) for x in d) == 8000 and [x[0] for x in d if x[2] != '0'] == ['Cousin theta=0'])
+s = R('S1'); ok('S1', 'OK (4 tests)' in s and 'Failures: 2' in s and 'expected 2906200' in s.replace('.0', '') and all(x in s for x in ('LVDZ0000ES#16', 'GBCX0000LU#09')))
+s = R('S2').split('\n'); ok('S2', 'LRs=5000 of 5000' in s[0] and 'profiles 4000' in s[0] and 'succeeded=true failure=null' in s[1] and 'LRs=5000' not in s[1] and 'profiles none' in s[1] and 'error message=null' in s[1] and any('None of the records' in x for x in s[2:]))
+s = R('S3'); ok('S3', '31 s after profile 5: iterator delivered 5 of 200, reported exclusions 0' in s and '20 s after profile 5: iterator delivered 200 of 200' in s)
+ok('S4', 'dropin=0.01 theta=null lrThreshold=null rare=null' in R('S4'))
+s = R('S5'); ok('S5', s.count('reading back []') == 2 and '87.6' in s and '202.98' in s)
+s = R('B1'); ok('B1: order of replicates', len(re.findall(r'LR=220\.49', s)) == 2 and len(re.findall(r'LR=1\.1967\d*E-12', s)) == 2 and len(re.findall(r'LR=35\.361', s)) == 2)
+w = [int(x) for x in re.findall(r'value (\d+)/1000', s)]; ok(f'B1: non-contributor test, {min(w)}-{max(w)} of 1,000 affected', min(w) >= 25 and max(w) <= 120)
+v = [float(x) for x in re.findall(r'log10 (-?[\d.]+)', R('L1'))]; ok('L1', v == [11.41, 11.41, 3.68, .32, .32, -17.67])
+ok('L2', 'median 0.02, max 0.21; largest single-locus factor 1.62' in R('L2'))
+v = {(x, y): float(z) for x, y, z in re.findall(r'hypothesis=(\S+) panel=(\S+) .*?loci=(\S+)', R('L3'))}; ok('L3', v['0.05', '0.5'] < 1 and v['0.50', '0.05'] > 4.5)
+s = R('L4'); ok('L4', s.count('theta=0.01 dropin=0.01 rare=0.001') == 7 and 'UNCLE_NEPHEW' in s and 'empty case number -> restore ok=false' in s and 'rel=Sibling relative=null' in s)
+s = R('C1'); ok('C1', 'P=Unknown 1, A=Unknown 1, B=Unknown 1' in s and 'A=Unknown 1, B=Unknown 2' in s)
+s = R('C2_C3'); ok('C2', all(x in s for x in ('"3.229e-03"', '"missing1"  "2.691e-05"', '"missing2"  "1.495e-07"', 'missing1 0.02691  missing2 0.1495')))
+rows = re.findall(r'\] "([\d.]+)"\s+"(S\d)" "(S\d)"', s); ok('C3', len(rows) == 7 and not any({x, y} == {'S2', 'S5'} for _, x, y in rows) and sum({x, y} == {'S1', 'S2'} for _, x, y in rows) == 2)
+s = R('C4'); ok('C4', 'bigmemory TRUE' in s and s.count('NOT LISTED') == 4 and '126 63' in s)
+sys.exit(bad > 0)

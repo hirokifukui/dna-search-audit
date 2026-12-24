@@ -1,0 +1,6 @@
+GUI h2 none: succeeded=true failure=null LRs=20000 of 20000 hits=1 error message=null
+GUI h2 refuse: succeeded=true failure=null LRs=2500 of 20000 hits=0 error message=null
+GUI h2 stop: succeeded=false failure=java.lang.RuntimeException: org.h2.jdbc.JdbcSQLNonTransientException: IO Exception: "java.io.EOFException" [90028-214] LRs=1049 of 20000 hits=0 error message=<html><b>Search failed!</b><br>Please check the logfile for details.<br>The message was:<br>  <i>org.h2.jdbc.JdbcSQLNonTransientException: IO Exception: "java.io.EOFException" [90028-214]</i>
+GUI postgres none: succeeded=true failure=null LRs=20000 of 20000 hits=1 error message=null
+GUI postgres refuse: succeeded=true failure=null LRs=2500 of 20000 hits=0 error message=null
+GUI postgres stop: succeeded=true failure=null LRs=2000 of 20000 hits=0 error message=null

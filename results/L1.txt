@@ -1,0 +1,6 @@
+LR checks/data/ref_P1.csv | checks/data/stain_alleles.csv | log10 11.41 
+LR checks/data/ref_P1.csv | checks/data/stain_interleaved.csv | log10 11.41 
+LR checks/data/ref_P1.csv | checks/data/stain_LRM2.csv | log10 3.68 
+LR checks/data/ref_P2.csv | checks/data/stain_alleles.csv | log10 0.32 
+LR checks/data/ref_P2.csv | checks/data/stain_interleaved.csv | log10 0.32 
+LR checks/data/ref_P2.csv | checks/data/stain_LRM2.csv | log10 -17.67 

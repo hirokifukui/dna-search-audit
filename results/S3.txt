@@ -1,0 +1,3 @@
+WATCH pause 0 s after profile 5: iterator delivered 200 of 200, reported exclusions 0
+WATCH pause 20 s after profile 5: iterator delivered 200 of 200, reported exclusions 0
+WATCH pause 31 s after profile 5: iterator delivered 5 of 200, reported exclusions 0

@@ -1,0 +1,7 @@
+bigmemory TRUE 
+60 markers, A and B identical (score 120 , threshold 90 ): 0 B A 120 60 
+63 markers, A and B identical (score 126 , threshold 95 ): 0 B A 126 63 
+64 markers, A and B identical (score 128 , threshold 96 ): NOT LISTED 
+100 markers, A and B identical (score 200 , threshold 150 ): NOT LISTED 
+121 markers, A and B identical (score 242 , threshold 182 ): NOT LISTED 
+130 markers, A and B identical (score 260 , threshold 195 ): NOT LISTED 

@@ -1,0 +1,53 @@
+{
+  "title": "Fourteen faults in SmartRank, LRmix Studio and CaseSolver (findings and checks)",
+  "upload_type": "software",
+  "version": "1.0.0",
+  "creators": [
+    {
+      "name": "Fukui, Hiroki",
+      "affiliation": "Research Institute of Criminal Psychiatry / Sex Offender Medical Center, Tokyo, Japan; Department of Neuropsychiatry, Kyoto University, Kyoto, Japan",
+      "orcid": "0009-0008-7122-522X"
+    }
+  ],
+  "description": "<p>Fourteen faults found in three open-source programs for forensic DNA comparison: SmartRank (510383f), LRmix Studio (2620851) and CaseSolver 2.2.0 (db195b5). Findings with place, conditions and effect, scripts that show the faults in the programs built from source, and their output. Nothing is corrected. It is not known whether any case was affected.</p>",
+  "license": "gpl-3.0-only",
+  "access_right": "open",
+  "keywords": [
+    "DNA database search",
+    "likelihood ratio",
+    "random match probability",
+    "software validation",
+    "SmartRank",
+    "LRmix Studio",
+    "CaseSolver"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://github.com/smartrank/smartrank",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://github.com/smartrank/lrmixstudio",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://github.com/oyvble/casesolver",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "10.5281/zenodo.25591322",
+      "relation": "continues",
+      "scheme": "doi"
+    },
+    {
+      "identifier": "https://github.com/hirokifukui/dna-search-audit",
+      "relation": "isIdenticalTo",
+      "scheme": "url"
+    }
+  ],
+  "notes": "Scripts: GPL-3.0. Findings, documentation and results: CC BY 4.0.",
+  "publication_date": "2026-12-24"
+}

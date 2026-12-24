@@ -1,0 +1,7 @@
+import java.io.*;import java.util.*;import nl.minvenj.nfi.smartrank.domain.*;import nl.minvenj.nfi.smartrank.raven.messages.*;import nl.minvenj.nfi.smartrank.messages.data.*;
+public class SrWatch { public static void main(String[] a)throws Exception{ File f=new File("work/run/db.csv");try(PrintWriter w=new PrintWriter(f)){w.println("specimenId,TH01_1,TH01_2,FGA_1,FGA_2");for(int i=1;i<=200;i++)w.println("ID"+i+",6,9,20,"+(18+i%8));}
+ MessageBus m=MessageBus.getInstance();m.send("x",new EnabledLociMessage(Arrays.asList("TH01","FGA")));AnalysisParameters ap=new AnalysisParameters();Sample e=new Sample("E","f");Locus l=new Locus("TH01");l.addAllele(new Allele("6"));e.addLocus(l);ap.setEnabledCrimesceneProfiles(Arrays.asList(e));m.send("x",new AnalysisParametersMessage(ap));ProsecutionHypothesis hp=new ProsecutionHypothesis();hp.setCandidateDropout(.1);m.send("x",new ProsecutionHypothesisMessage(hp));m.waitIdle(3000);
+ for(int pause:new int[]{0,20000,31000}){DNADatabase db=new DNADatabase(f);db.validate(new nl.minvenj.nfi.smartrank.io.databases.DatabaseValidationEventListener(){public void onProblem(String x,String y,String z){}public void onProgress(long x,long y){}});
+  Iterator<Sample> it=db.iterator(new Properties());int n=0;while(it.hasNext()){it.next();if(++n==5)Thread.sleep(pause);}
+  System.out.println("WATCH pause "+pause/1000+" s after profile 5: iterator delivered "+n+" of "+db.getRecordCount()+", reported exclusions "+db.getBadRecordList().size());}
+ System.exit(0);}}

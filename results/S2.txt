@@ -1,0 +1,7 @@
+E2E control: succeeded=true failure=null LRs=5000 of 5000 hits=[9.5945E+01] profiles 4000 excluded=0 error message=null report=SmartRank-E.pdf
+E2E database lost during the search: succeeded=true failure=null LRs=300 of 5000 hits=[] profiles none excluded=0 error message=null report=SmartRank-E.pdf
+PDF report of the second search:
+None of the records in the database resulted in an LR > 1
+Number of LRs calculated:         300
+Number of LRs over 1:             0
+Number of records: 5000
